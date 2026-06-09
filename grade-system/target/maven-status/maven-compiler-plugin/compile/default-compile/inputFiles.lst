@@ -1,0 +1,17 @@
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\controller\ScoreController.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\entity\User.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\util\R.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\service\impl\ScoreServiceImpl.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\mapper\StudentMapper.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\entity\Score.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\config\GlobalExceptionHandler.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\mapper\UserMapper.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\service\impl\UserServiceImpl.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\controller\UserController.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\GradeApplication.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\mapper\ScoreMapper.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\service\UserService.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\config\AopLogAspect.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\entity\Student.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\service\ScoreService.java
+D:\新建文件夹 (3)\学生信息管理系统\grade-system\src\main\java\com\grade\config\DataSourceHealthChecker.java
